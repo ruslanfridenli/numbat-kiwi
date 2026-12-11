@@ -36,3 +36,4 @@
 - patch 41 — numbat kiwi — pixel invaders
 - patch 42 — numbat kiwi — pixel invaders
 - patch 43 — numbat kiwi — pixel invaders
+- patch 44 — numbat kiwi — pixel invaders
