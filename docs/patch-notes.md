@@ -24,3 +24,4 @@
 - patch 29 — numbat kiwi — pixel invaders
 - patch 30 — numbat kiwi — pixel invaders
 - patch 31 — numbat kiwi — pixel invaders
+- patch 32 — numbat kiwi — pixel invaders
