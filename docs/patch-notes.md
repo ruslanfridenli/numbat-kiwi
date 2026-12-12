@@ -211,3 +211,4 @@
 - patch 35 — numbat kiwi — pixel invaders
 - patch 36 — numbat kiwi — pixel invaders
 - patch 37 — numbat kiwi — pixel invaders
+- patch 38 — numbat kiwi — pixel invaders
