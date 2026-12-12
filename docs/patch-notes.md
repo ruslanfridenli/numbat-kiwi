@@ -122,3 +122,4 @@
 - patch 23 — numbat kiwi — pixel invaders
 - patch 24 — numbat kiwi — pixel invaders
 - patch 25 — numbat kiwi — pixel invaders
+- patch 26 — numbat kiwi — pixel invaders
