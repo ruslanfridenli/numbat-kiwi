@@ -95,3 +95,4 @@
 - patch 51 — numbat kiwi — pixel invaders
 - patch 52 — numbat kiwi — pixel invaders
 - patch 53 — numbat kiwi — pixel invaders
+- patch 54 — numbat kiwi — pixel invaders
