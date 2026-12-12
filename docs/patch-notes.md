@@ -202,3 +202,4 @@
 - patch 26 — numbat kiwi — pixel invaders
 - patch 27 — numbat kiwi — pixel invaders
 - patch 28 — numbat kiwi — pixel invaders
+- patch 29 — numbat kiwi — pixel invaders
