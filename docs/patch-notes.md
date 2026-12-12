@@ -129,3 +129,4 @@
 - patch 30 — numbat kiwi — pixel invaders
 - patch 31 — numbat kiwi — pixel invaders
 - patch 32 — numbat kiwi — pixel invaders
+- patch 33 — numbat kiwi — pixel invaders
