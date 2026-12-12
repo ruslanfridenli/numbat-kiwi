@@ -180,3 +180,4 @@
 - patch 4 — numbat kiwi — pixel invaders
 - patch 5 — numbat kiwi — pixel invaders
 - patch 6 — numbat kiwi — pixel invaders
+- patch 7 — numbat kiwi — pixel invaders
