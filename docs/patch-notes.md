@@ -235,3 +235,4 @@
 - patch 64 — numbat kiwi — pixel invaders
 - patch 65 — numbat kiwi — pixel invaders
 - patch 66 — numbat kiwi — pixel invaders
+- patch 67 — numbat kiwi — pixel invaders
