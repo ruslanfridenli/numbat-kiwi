@@ -380,3 +380,4 @@
 - patch 49 — numbat kiwi — pixel invaders
 - patch 50 — numbat kiwi — pixel invaders
 - patch 56 — numbat kiwi — pixel invaders
+- patch 57 — numbat kiwi — pixel invaders
