@@ -327,3 +327,4 @@
 - patch 93 — numbat kiwi — pixel invaders
 - patch 94 — numbat kiwi — pixel invaders
 - patch 95 — numbat kiwi — pixel invaders
+- patch 96 — numbat kiwi — pixel invaders
