@@ -315,3 +315,4 @@
 - patch 81 — numbat kiwi — pixel invaders
 - patch 82 — numbat kiwi — pixel invaders
 - patch 83 — numbat kiwi — pixel invaders
+- patch 84 — numbat kiwi — pixel invaders
