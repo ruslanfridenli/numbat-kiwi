@@ -370,3 +370,4 @@
 - patch 39 — numbat kiwi — pixel invaders
 - patch 40 — numbat kiwi — pixel invaders
 - patch 41 — numbat kiwi — pixel invaders
+- patch 42 — numbat kiwi — pixel invaders
