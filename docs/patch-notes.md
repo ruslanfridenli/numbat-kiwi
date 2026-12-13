@@ -496,3 +496,4 @@
 - patch 187 — numbat kiwi — pixel invaders
 - patch 188 — numbat kiwi — pixel invaders
 - patch 189 — numbat kiwi — pixel invaders
+- patch 190 — numbat kiwi — pixel invaders
