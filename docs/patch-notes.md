@@ -551,3 +551,4 @@
 - patch 247 — numbat kiwi — pixel invaders
 - patch 248 — numbat kiwi — pixel invaders
 - patch 249 — numbat kiwi — pixel invaders
+- patch 250 — numbat kiwi — pixel invaders
