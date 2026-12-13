@@ -510,3 +510,4 @@
 - patch 201 — numbat kiwi — pixel invaders
 - patch 202 — numbat kiwi — pixel invaders
 - patch 203 — numbat kiwi — pixel invaders
+- patch 204 — numbat kiwi — pixel invaders
